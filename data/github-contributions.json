@@ -1,12 +1,20 @@
 {
-  "lastUpdated": "2026-12-29T06:07:52.638Z",
+  "lastUpdated": "2026-12-30T05:13:21.461Z",
   "username": "Adarshkumar0509",
   "totalCommits": 100,
-  "totalPRs": 52,
+  "totalPRs": 53,
   "mergedPRs": 51,
-  "openPRs": 1,
+  "openPRs": 2,
   "totalIssues": 23,
   "recentActivity": [
+    {
+      "type": "pull_request",
+      "title": "Highlight voted card thumbs",
+      "url": "https://github.com/OWASP/cornucopia/pull/4051",
+      "date": "2026-12-30T04:06:07Z",
+      "state": "open",
+      "ref": "#4051"
+    },
     {
       "type": "pull_request",
       "title": "Fix/race condition game start",
@@ -145,13 +153,6 @@
       "date": "2026-10-24T14:32:58Z",
       "state": "merged",
       "ref": "#3643"
-    },
-    {
-      "type": "commit",
-      "title": "fix: copy patches directory into Docker build context for pnpm install",
-      "url": "https://github.com/OWASP/cornucopia/commit/329add458b2d003bac7d028a3e154a9ab0586bf6",
-      "date": "2026-10-21T06:04:01Z",
-      "ref": "#329add4"
     }
   ]
 }
