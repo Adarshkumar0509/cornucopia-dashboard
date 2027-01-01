@@ -1,12 +1,28 @@
 {
-  "lastUpdated": "2026-12-31T05:16:35.699Z",
+  "lastUpdated": "2027-01-01T05:39:52.934Z",
   "username": "Adarshkumar0509",
   "totalCommits": 100,
-  "totalPRs": 53,
+  "totalPRs": 52,
   "mergedPRs": 51,
-  "openPRs": 2,
-  "totalIssues": 23,
+  "openPRs": 1,
+  "totalIssues": 25,
   "recentActivity": [
+    {
+      "type": "issue",
+      "title": "replace_docx_inline_text crashes when a .docx template contains \"meta\"",
+      "url": "https://github.com/OWASP/cornucopia/issues/4104",
+      "date": "2027-01-01T00:55:06Z",
+      "state": "open",
+      "ref": "#4104"
+    },
+    {
+      "type": "issue",
+      "title": "Version and Language dropdowns on card pages are missing their arrow icon",
+      "url": "https://github.com/OWASP/cornucopia/issues/4094",
+      "date": "2026-12-31T15:13:46Z",
+      "state": "closed",
+      "ref": "#4094"
+    },
     {
       "type": "pull_request",
       "title": "Highlight voted card thumbs",
@@ -138,21 +154,6 @@
       "url": "https://github.com/OWASP/cornucopia/commit/ac7d8ff6371c39cecf4a5ee19078838a8f570644",
       "date": "2026-10-26T05:06:49Z",
       "ref": "#ac7d8ff"
-    },
-    {
-      "type": "commit",
-      "title": "feat: consolidate website config and add translation route smoke tests",
-      "url": "https://github.com/OWASP/cornucopia/commit/96df51febdec492a763e04ba371f49a37c6b0386",
-      "date": "2026-10-25T06:57:40Z",
-      "ref": "#96df51f"
-    },
-    {
-      "type": "pull_request",
-      "title": "fix: add missing backslash in ZAP website nightly scan workflow",
-      "url": "https://github.com/OWASP/cornucopia/pull/3643",
-      "date": "2026-10-24T14:32:58Z",
-      "state": "merged",
-      "ref": "#3643"
     }
   ]
 }
