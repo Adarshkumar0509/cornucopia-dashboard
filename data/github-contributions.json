@@ -1,17 +1,84 @@
 {
-  "lastUpdated": "2027-01-01T05:39:52.934Z",
+  "lastUpdated": "2027-01-02T05:03:51.402Z",
   "username": "Adarshkumar0509",
   "totalCommits": 100,
-  "totalPRs": 52,
-  "mergedPRs": 51,
-  "openPRs": 1,
-  "totalIssues": 25,
+  "totalPRs": 54,
+  "mergedPRs": 52,
+  "openPRs": 2,
+  "totalIssues": 27,
   "recentActivity": [
+    {
+      "type": "pull_request",
+      "title": "fix start_game race condition with atomic update",
+      "url": "https://github.com/OWASP/cornucopia/pull/4115",
+      "date": "2027-01-02T04:05:08Z",
+      "state": "merged",
+      "ref": "#4115"
+    },
+    {
+      "type": "commit",
+      "title": "refresh game state on too_few_players rollback",
+      "url": "https://github.com/OWASP/cornucopia/commit/bb20c744595a3752fb75eaaa2e1e3646e74776f4",
+      "date": "2027-01-01T21:00:25Z",
+      "ref": "#bb20c74"
+    },
+    {
+      "type": "issue",
+      "title": "copi: continue votes carry over to the next round when a round finishes normally",
+      "url": "https://github.com/OWASP/cornucopia/issues/4119",
+      "date": "2027-01-01T19:41:56Z",
+      "state": "open",
+      "ref": "#4119"
+    },
+    {
+      "type": "commit",
+      "title": "recheck player count and tighten concurrent start test",
+      "url": "https://github.com/OWASP/cornucopia/commit/616c7f528b7510770f3a4812b872a103ee5f2f43",
+      "date": "2027-01-01T18:29:03Z",
+      "ref": "#616c7f5"
+    },
+    {
+      "type": "commit",
+      "title": "reload players after claim and add concurrent start test",
+      "url": "https://github.com/OWASP/cornucopia/commit/d5735db43cd886d56694bc50b88ffbf1711bbcba",
+      "date": "2027-01-01T17:33:41Z",
+      "ref": "#d5735db"
+    },
+    {
+      "type": "issue",
+      "title": "pipenv 2026.19.0 (#4109) fails CI because cyclonedx-python-lib isn't in requirements.txt",
+      "url": "https://github.com/OWASP/cornucopia/issues/4114",
+      "date": "2027-01-01T17:26:31Z",
+      "state": "open",
+      "ref": "#4114"
+    },
+    {
+      "type": "pull_request",
+      "title": "fix: skip non-string values in replace_docx_inline_text",
+      "url": "https://github.com/OWASP/cornucopia/pull/4113",
+      "date": "2027-01-01T13:42:24Z",
+      "state": "open",
+      "ref": "#4113"
+    },
+    {
+      "type": "commit",
+      "title": "reload game on already_started and add card to regression test",
+      "url": "https://github.com/OWASP/cornucopia/commit/2c5d607279ccefb77e30c84865d2c709ea8bc104",
+      "date": "2027-01-01T13:24:03Z",
+      "ref": "#2c5d607"
+    },
+    {
+      "type": "commit",
+      "title": "fix start_game race condition with atomic update",
+      "url": "https://github.com/OWASP/cornucopia/commit/a835c95a2c09fff713d221f37e9e1fb54c35538e",
+      "date": "2027-01-01T11:16:27Z",
+      "ref": "#a835c95"
+    },
     {
       "type": "issue",
       "title": "replace_docx_inline_text crashes when a .docx template contains \"meta\"",
       "url": "https://github.com/OWASP/cornucopia/issues/4104",
-      "date": "2027-01-01T00:55:06Z",
+      "date": "2027-01-01T09:37:17Z",
       "state": "open",
       "ref": "#4104"
     },
@@ -91,69 +158,6 @@
       "url": "https://github.com/OWASP/cornucopia/commit/292b88d158f77c3a7b8e1ce7fa900659a51a8c14",
       "date": "2026-11-01T19:11:21Z",
       "ref": "#292b88d"
-    },
-    {
-      "type": "commit",
-      "title": "fix: add disk cleanup step to prevent runner out of space error",
-      "url": "https://github.com/OWASP/cornucopia/commit/eac8ed0cba74f5fa14fc5fd08118490fcb11be01",
-      "date": "2026-11-01T06:31:18Z",
-      "ref": "#eac8ed0"
-    },
-    {
-      "type": "commit",
-      "title": "fix",
-      "url": "https://github.com/OWASP/cornucopia/commit/1804ccc371d354d45e01c7434c1b0f2e5a4342ce",
-      "date": "2026-10-30T20:54:27Z",
-      "ref": "#1804ccc"
-    },
-    {
-      "type": "commit",
-      "title": "fix for build failure",
-      "url": "https://github.com/OWASP/cornucopia/commit/8b6eb1b448d1630daa2f87da8fce4636ab613c96",
-      "date": "2026-10-30T20:49:59Z",
-      "ref": "#8b6eb1b"
-    },
-    {
-      "type": "commit",
-      "title": "fix",
-      "url": "https://github.com/OWASP/cornucopia/commit/4b67893b908b434189c461fe277e652340314d62",
-      "date": "2026-10-30T20:43:12Z",
-      "ref": "#4b67893"
-    },
-    {
-      "type": "commit",
-      "title": "Rename decks.yaml to application.yaml and update all references",
-      "url": "https://github.com/OWASP/cornucopia/commit/64093bb9153d37efe809b5e3edb7929f5225ad46",
-      "date": "2026-10-30T20:37:38Z",
-      "ref": "#64093bb"
-    },
-    {
-      "type": "commit",
-      "title": "refactor: move card entries to decks.yaml and read via getAppConfig",
-      "url": "https://github.com/OWASP/cornucopia/commit/b7a0861a5a3d8937525b7ee0869f0b9c780f5dd2",
-      "date": "2026-10-30T20:26:55Z",
-      "ref": "#b7a0861"
-    },
-    {
-      "type": "commit",
-      "title": "refactor: move headers to decks.yaml and rename deck-config to app-config",
-      "url": "https://github.com/OWASP/cornucopia/commit/f6622d6502b5cb400dea463ffaa2004436d8f456",
-      "date": "2026-10-26T14:55:41Z",
-      "ref": "#f6622d6"
-    },
-    {
-      "type": "commit",
-      "title": "fix: update smoke-test.js to use deck-config instead of parsing svelte.config.js",
-      "url": "https://github.com/OWASP/cornucopia/commit/d7aa73c6d0a8fd9aedf9b97ac4ba4b4853ba918b",
-      "date": "2026-10-26T06:00:19Z",
-      "ref": "#d7aa73c"
-    },
-    {
-      "type": "commit",
-      "title": "fix",
-      "url": "https://github.com/OWASP/cornucopia/commit/ac7d8ff6371c39cecf4a5ee19078838a8f570644",
-      "date": "2026-10-26T05:06:49Z",
-      "ref": "#ac7d8ff"
     }
   ]
 }
